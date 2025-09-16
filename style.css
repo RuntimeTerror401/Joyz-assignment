@@ -1,0 +1,108 @@
+/* General Body and Font Styles */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #1a2c42;
+    text-align: center;
+}
+
+/* Task Creation Form */
+.task-form-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#add-task-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#add-task-form input,
+#add-task-form textarea,
+#add-task-form button {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+#add-task-form button {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#add-task-form button:hover {
+    background-color: #0056b3;
+}
+
+/* Kanban Board Layout */
+.kanban-board {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.kanban-column {
+    flex: 1;
+    background-color: #e9ecef;
+    padding: 15px;
+    border-radius: 8px;
+    min-width: 280px;
+}
+
+.tasks-container {
+    min-height: 200px; /* Provides a drop zone even when empty */
+    padding-top: 10px;
+}
+
+/* Individual Task Card Styles */
+.task-card {
+    background-color: #fff;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    cursor: grab;
+}
+
+.task-card:active {
+    cursor: grabbing;
+}
+
+.task-card h4 {
+    margin: 0 0 10px 0;
+}
+
+.task-card p {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Dragging visual feedback */
+.dragging {
+    opacity: 0.5;
+    transform: rotate(3deg);
+}
+
+.drag-over {
+    background-color: #d6eaff; /* Highlight column when dragging over it */
+    border: 2px dashed #007bff;
+}
